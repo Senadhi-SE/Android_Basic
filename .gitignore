@@ -1,0 +1,48 @@
+# --- IDE & Editor Files ---
+*.iml
+.idea/
+# Specifically ignored from your first list:
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# --- Build & Compiled Outputs ---
+.gradle/
+build/
+/build
+bin/
+gen/
+out/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.dex
+*.class
+output.json
+
+# --- Local Configuration (DO NOT SHARE) ---
+local.properties
+/local.properties
+
+# --- Log & OS Files ---
+*.log
+.DS_Store
+Thumbs.db
+
+# --- Android Specific ---
+captures/
+/captures
+*.hprof
+gen-external-apklibs
+
+# --- Security & Credentials (Sensitive Data) ---
+*.jks
+*.keystore
+google-services.json
